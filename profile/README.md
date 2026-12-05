@@ -9,7 +9,7 @@ A catalogue of 22 Agent Skills for Claude Code and other agents that read the SK
 - License: MIT.
 - Least privilege: read-only tool lists where possible; no direct network calls. Some skills use connector tools that you configure yourself.
 
-Test counts below were measured on 2026-12-04 by running `python -B tests/run_tests.py` on each repository's current main branch.
+Test counts below were measured on 2026-12-04 by running `python -B tests/run_tests.py` on each repository's current main branch; scanning-agent-skills was measured on 2026-12-05, after its rework.
 
 ## Catalogue
 
@@ -27,7 +27,7 @@ Test counts below were measured on 2026-12-04 by running `python -B tests/run_te
 |---|---|---|
 | [auditing-dependency-risk](https://github.com/Claude-Booster/auditing-dependency-risk) | Audits manifests and lockfiles for CVEs, unpinned or abandoned packages, typosquats and license conflicts. | 50 |
 | [hardening-infrastructure-code](https://github.com/Claude-Booster/hardening-infrastructure-code) | Reviews Terraform, Kubernetes, Dockerfiles and cloud IaC for misconfigurations and returns prioritized fixes. | 48 |
-| [scanning-agent-skills](https://github.com/Claude-Booster/scanning-agent-skills) | Reviews an agent skill or plugin before install and returns a risk verdict with findings. | 86 |
+| [scanning-agent-skills](https://github.com/Claude-Booster/scanning-agent-skills) | Returns an install verdict for an agent skill or plugin, with a permission map, a reviewer-manipulation check and the fewest fixes to a better verdict. | 125 |
 
 ### Operations
 
