@@ -27,7 +27,7 @@ Test counts below were measured on 2026-12-04 by running `python -B tests/run_te
 |---|---|---|
 | [auditing-dependency-risk](https://github.com/Claude-Booster/auditing-dependency-risk) | Audits manifests and lockfiles for CVEs, unpinned or abandoned packages, typosquats and license conflicts. | 50 |
 | [hardening-infrastructure-code](https://github.com/Claude-Booster/hardening-infrastructure-code) | Reviews Terraform, Kubernetes, Dockerfiles and cloud IaC for misconfigurations and returns prioritized fixes. | 48 |
-| [scanning-agent-skills](https://github.com/Claude-Booster/scanning-agent-skills) | Returns an install verdict for an agent skill or plugin, with a permission map, a reviewer-manipulation check and the fewest fixes to a better verdict. | 125 |
+| [scanning-agent-skills](https://github.com/Claude-Booster/scanning-agent-skills) | Returns an install verdict for an agent skill or plugin, with a permission map, a reviewer-manipulation check, the fewest fixes to a better verdict and a PROCEED, RE-REVIEW or HOLD call on updates. | 165 |
 
 ### Operations
 
