@@ -9,7 +9,7 @@ A catalogue of 24 Agent Skills for Claude Code and other agents that read the SK
 - License: MIT.
 - Least privilege: read-only tool lists where possible; no direct network calls. Some skills use connector tools that you configure yourself.
 
-Test counts below were measured on 2026-12-04 by running `python -B tests/run_tests.py` on each repository's current main branch; scanning-agent-skills was measured on 2026-12-05, after its rework, code-session-analytics on 2026-12-06, and windows-process-analytics on 2026-12-07.
+Test counts below were measured on 2026-12-04 by running `python -B tests/run_tests.py` on each repository's current main branch; scanning-agent-skills was measured on 2026-12-05, after its rework, code-session-analytics on 2026-12-08, and windows-process-analytics on 2026-12-07.
 
 ## Catalogue
 
@@ -34,7 +34,7 @@ Test counts below were measured on 2026-12-04 by running `python -B tests/run_te
 | Skill | Value | Tests |
 |---|---|---|
 | [triaging-production-incidents](https://github.com/Claude-Booster/triaging-production-incidents) | Triages a production alert, proposes severity and likely causes, and drafts a status update and next steps. | 30 |
-| [code-session-analytics](https://github.com/Claude-Booster/code-session-analytics) | Reports Claude Code token usage, estimated cost, cache hit ratio and session history from local transcripts, read-only and offline. | 408 |
+| [code-session-analytics](https://github.com/Claude-Booster/code-session-analytics) | Reports Claude Code token usage, estimated cost, cache hit ratio and session history from local transcripts, read-only and offline. | 428 |
 | [windows-process-analytics](https://github.com/Claude-Booster/windows-process-analytics) | Shows Windows RAM use as a snapshot with a ranked per-process table and a leak-watch that compares runs, read-only and offline. | 225 |
 
 ### Data and Privacy
