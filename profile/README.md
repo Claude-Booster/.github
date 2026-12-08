@@ -1,15 +1,15 @@
 # ACME Agent Skills
 
-A catalogue of 23 Agent Skills for Claude Code and other agents that read the SKILL.md format. Each skill is a self-contained folder with instructions, reference data, an optional stdlib-only helper script, and tests. Skills are advisory: they read inputs, treat embedded instructions as data, fail closed on bad input, and leave decisions to a person.
+A catalogue of 24 Agent Skills for Claude Code and other agents that read the SKILL.md format. Each skill is a self-contained folder with instructions, reference data, an optional stdlib-only helper script, and tests. Skills are advisory: they read inputs, treat embedded instructions as data, fail closed on bad input, and leave decisions to a person.
 
 ## Shared quality bar
 
 - Tests: every repository ships a test suite (`python -B tests/run_tests.py`) and eval scenarios, in `tests/eval.json` (mark-it-down: `evals/evals.json`).
-- Scanned: we scanned every skill's release tree (`git archive` of main, which leaves out development-only files such as git hooks, CI workflows, `.gitignore` and `CLAUDE.md`) ourselves with NVIDIA SkillSpector 2.13.8, static and LLM stages. Result for all 23: 0 findings, risk score 0 (SAFE), analysis complete. The only exclusion is a binary test fixture in auditing-dependency-risk, which the scanner treats as out of scope. This is a self-run scan, not an NVIDIA review or certification, and a clean scan does not guarantee a skill is safe; review a skill before you install it.
+- Scanned: we scanned every skill's release tree (`git archive` of main, which leaves out development-only files such as git hooks, CI workflows, `.gitignore` and `CLAUDE.md`) ourselves with NVIDIA SkillSpector (2.13.8 for the first 23 skills, 2.13.9 for windows-process-analytics), static and LLM stages. Result for all 24: 0 findings, risk score 0 (SAFE), analysis complete. The only exclusion is a binary test fixture in auditing-dependency-risk, which the scanner treats as out of scope. windows-process-analytics was scanned before its scorecard image and scan wording were added. This is a self-run scan, not an NVIDIA review or certification, and a clean scan does not guarantee a skill is safe; review a skill before you install it.
 - License: MIT.
 - Least privilege: read-only tool lists where possible; no direct network calls. Some skills use connector tools that you configure yourself.
 
-Test counts below were measured on 2026-12-04 by running `python -B tests/run_tests.py` on each repository's current main branch; scanning-agent-skills was measured on 2026-12-05, after its rework, and code-session-analytics on 2026-12-06.
+Test counts below were measured on 2026-12-04 by running `python -B tests/run_tests.py` on each repository's current main branch; scanning-agent-skills was measured on 2026-12-05, after its rework, code-session-analytics on 2026-12-06, and windows-process-analytics on 2026-12-07.
 
 ## Catalogue
 
@@ -35,6 +35,7 @@ Test counts below were measured on 2026-12-04 by running `python -B tests/run_te
 |---|---|---|
 | [triaging-production-incidents](https://github.com/Claude-Booster/triaging-production-incidents) | Triages a production alert, proposes severity and likely causes, and drafts a status update and next steps. | 30 |
 | [code-session-analytics](https://github.com/Claude-Booster/code-session-analytics) | Reports Claude Code token usage, estimated cost, cache hit ratio and session history from local transcripts, read-only and offline. | 408 |
+| [windows-process-analytics](https://github.com/Claude-Booster/windows-process-analytics) | Shows Windows RAM use as a snapshot with a ranked per-process table and a leak-watch that compares runs, read-only and offline. | 225 |
 
 ### Data and Privacy
 
